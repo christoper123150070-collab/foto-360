@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>360 Photo Viewer</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css"/>
+    
+    <style>
+        body { margin: 0; padding: 0; }
+        #panorama {
+            width: 100%;
+            height: 100vh; /* Memenuhi seluruh layar */
+        }
+    </style>
+</head>
+<body>
+
+    <div id="panorama"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js"></script>
+
+    <script>
+        pannellum.viewer('panorama', {
+            "type": "equirectangular",
+            "panorama": "URL_FOTO_360_ANDA.jpg", // Ganti dengan link foto kamu
+            "autoLoad": true,
+            "autoRotate": -2, // Berputar perlahan secara otomatis
+            "title": "Pemandangan 360",
+            "author": "Nama Anda"
+        });
+    </script>
+
+</body>
+</html>
